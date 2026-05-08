@@ -1,0 +1,12 @@
+{
+    "liveServer.settings.multiRootWorkspaceName": "fuul Hummas",
+    "editor.formatOnSave": true,
+    "html.format.enable": true,
+    "css.format.enable": true,
+    "[html]": {
+        "editor.formatOnSave": true
+    },
+    "[css]": {
+        "editor.formatOnSave": true
+    }
+}
